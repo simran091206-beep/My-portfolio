@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f8f6" />
+    <meta
+      name="description"
+      content="Simran — Computer Science student building thoughtful technology for real-world problems."
+    />
+    <title>Simran — Computer Science Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-frame">
+      <header class="topbar">
+        <a class="wordmark" href="#home" aria-label="Simran, home">Simran<span>®</span></a>
+        <div class="nav-actions">
+          <nav class="main-nav" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About me</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#internship">Internship</a>
+          </nav>
+          <a class="availability" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=simran091206@gmail.com" target="_blank" rel="noreferrer">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to internship opportunities</span>
+          </a>
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+            <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+            <svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 15.4A8.7 8.7 0 0 1 8.6 3.4 8.9 8.9 0 1 0 20.6 15.4Z"/></svg>
+            <span class="theme-label">Dark</span>
+          </button>
+          <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" id="home" aria-labelledby="hero-title">
+          <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+          <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+          <div class="hero-content">
+            <div class="portrait-wrap">
+              <img src="assets/simran-portrait.jpg" alt="Portrait of Simran" class="portrait" />
+            </div>
+            <p class="eyebrow hero-eyebrow"><span class="eyebrow-dot"></span>Computer Science &amp; Engineering</p>
+            <h1 id="hero-title">Simran<span class="verified" role="img" aria-label="Verified profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.4 14.5 4l3-.2 1.1 2.8 2.6 1.5-.7 2.9 1 2.8-2.1 2.2-.3 3-2.9.8-2.2 2.1-2.8-1-2.9.7-1.5-2.6-2.8-1.1.2-3L2.4 12l1.6-2.5-.2-3 2.8-1.1 1.5-2.6 2.9.7Z"/><path d="m8.5 12.2 2.1 2.1 4.9-5"/></svg></span></h1>
+            <p class="hero-role">Aspiring AI/ML Engineer · Building Practical Software Solutions</p>
+            <div class="hero-meta">
+              <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Karnal, Haryana, India</span>
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=simran091206@gmail.com" target="_blank" rel="noreferrer"><img class="brand-icon small-brand-icon" src="assets/icons/gmail.png" alt="" />Say hello</a>
+            </div>
+            <p class="hero-intro">I’m a computer science student aspiring to become an AI/ML engineer. I’m building my software development skills to create practical, intelligent tools that make everyday information easier to access.</p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=simran091206@gmail.com" target="_blank" rel="noreferrer">Let’s connect <span aria-hidden="true">↗</span></a>
+              <a class="button button-light" href="assets/simran-resume.pdf" download>Download resume <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+          <a class="scroll-cue" href="#about"><span></span>Scroll to explore</a>
+        </section>
+
+        <section class="ticker" aria-label="Areas of interest">
+          <div class="ticker-track">
+            <span class="ticker-item"><img class="ticker-python" src="assets/icons/python.svg" alt="" /><span>Python</span></span><i>✳</i>
+            <span class="ticker-item"><img class="ticker-photo" src="assets/images/ai-robot.png" alt="" /><span>Artificial intelligence</span></span><i>✳</i>
+            <span class="ticker-item"><img class="ticker-photo" src="assets/images/ui-ux.png" alt="" /><span>Web development · UI/UX</span></span><i>✳</i>
+            <span class="ticker-item"><img class="ticker-problem" src="assets/images/problem-solving.png" alt="" /><span>Problem solving</span></span><i>✳</i>
+            <span class="ticker-item" aria-hidden="true"><img class="ticker-python" src="assets/icons/python.svg" alt="" /><span>Python</span></span><i aria-hidden="true">✳</i>
+            <span class="ticker-item" aria-hidden="true"><img class="ticker-photo" src="assets/images/ai-robot.png" alt="" /><span>Artificial intelligence</span></span><i aria-hidden="true">✳</i>
+            <span class="ticker-item" aria-hidden="true"><img class="ticker-photo" src="assets/images/ui-ux.png" alt="" /><span>Web development · UI/UX</span></span><i aria-hidden="true">✳</i>
+            <span class="ticker-item" aria-hidden="true"><img class="ticker-problem" src="assets/images/problem-solving.png" alt="" /><span>Problem solving</span></span><i aria-hidden="true">✳</i>
+          </div>
+        </section>
+
+        <section class="timeline-section section-shell" aria-label="About, skills, education, internship, and highlights">
+          <div class="section-intro">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>A little about me</p>
+            <h2>Learning by<br /><span>making things.</span></h2>
+            <p class="section-intro-copy">A student mindset, a practical streak, and a growing collection of ideas brought to life.</p>
+          </div>
+
+          <div class="timeline-rows">
+            <article class="timeline-row" id="about" data-step="about">
+              <div class="timeline-label"><span class="label-marker"></span>About myself</div>
+              <div class="timeline-rail"><span class="rail-node"></span></div>
+              <div class="timeline-card about-card">
+                <p class="card-kicker">01 / WHO I AM</p>
+              <p class="about-copy">I’m pursuing a B.Tech in Computer Science and Engineering at IILM University and working toward a career in AI/ML engineering. I’m developing software skills to build practical intelligent tools, including ideas around agricultural supply chains and weather information.</p>
+                <div class="about-links">
+                  <a href="assets/simran-resume.pdf" download><span class="link-icon">↓</span>Download resume</a>
+                  <a href="https://www.linkedin.com/in/simran-kochhar-858658277/" target="_blank" rel="noreferrer"><img class="brand-icon small-brand-icon" src="assets/icons/linkedin.png" alt="" />LinkedIn</a>
+                  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=simran091206@gmail.com" target="_blank" rel="noreferrer"><img class="brand-icon small-brand-icon" src="assets/icons/gmail.png" alt="" />Email me</a>
+                </div>
+                <div class="stats-grid">
+                  <div><strong>02</strong><span>Featured projects</span></div>
+                  <div><strong>01</strong><span>Internship</span></div>
+                  <div><strong>2029</strong><span>Expected graduation</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="timeline-row" id="skills" data-step="skills">
+              <div class="timeline-label"><span class="label-marker"></span>Skills</div>
+              <div class="timeline-rail"><span class="rail-node"></span></div>
+              <div class="timeline-card skills-card">
+                <p class="card-kicker">02 / THINGS I WORK WITH</p>
+                <div class="skill-chips">
+                  <span>Python</span><span>C programming</span><span>SQL</span><span>Microsoft Excel</span><span>MS Office</span><span>Problem solving</span><span>Leadership</span><span>Communication</span><span>Teamwork</span>
+                </div>
+                <div class="skill-symbols" aria-label="Skills at a glance">
+                  <div class="skill-symbol"><img class="skill-logo" src="assets/icons/python.svg" alt="" /><span>Python</span></div>
+                  <div class="skill-symbol"><img class="skill-logo" src="assets/icons/c-language.png" alt="" /><span>C</span></div>
+                  <div class="skill-symbol"><img class="skill-logo" src="assets/icons/sql.png" alt="" /><span>SQL</span></div>
+                  <div class="skill-symbol"><img class="skill-logo" src="assets/icons/excel.png" alt="" /><span>Excel</span></div>
+                  <div class="skill-symbol"><img class="skill-logo" src="assets/images/problem-solving.png" alt="" /><span>Problem solving</span></div>
+                </div>
+                <div class="skill-note"><span class="skill-note-icon">✳</span><p>Currently learning, building, and adding new tools to the kit.</p></div>
+              </div>
+            </article>
+
+            <article class="timeline-row education-row" id="education" data-step="education">
+              <div class="timeline-label"><span class="label-marker"></span>Education</div>
+              <div class="timeline-rail"><span class="rail-node"></span></div>
+              <div class="timeline-card education-card">
+                <p class="card-kicker">03 / WHERE I’M LEARNING</p>
+                <div class="education-degree">
+                  <div class="education-heading">
+                    <img class="education-logo" src="assets/images/iilm-logo.png" alt="IILM University logo" />
+                    <div>
+                      <div class="education-dates">JAN 2025 — JAN 2029</div>
+                      <h3>IILM University</h3>
+                      <p>B.Tech in Computer Science and Engineering</p>
+                      <span class="education-location">Gurugram, Haryana</span>
+                    </div>
+                  </div>
+                  <span class="education-status">Completed first year</span>
+                </div>
+                <div class="school-results">
+                  <div><span>Senior Secondary · Class 12</span><strong>83%</strong></div>
+                  <div><span>Secondary · Class 10</span><strong>90%</strong></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="timeline-row" id="internship" data-step="internship">
+              <div class="timeline-label"><span class="label-marker"></span>Internship</div>
+              <div class="timeline-rail"><span class="rail-node"></span></div>
+              <div class="timeline-card experience-card">
+                <p class="card-kicker">04 / WHERE I’VE CONTRIBUTED</p>
+                <div class="experience-heading">
+                  <img class="experience-logo" src="assets/images/sems-logo.png" alt="SEMS Welfare Foundation logo" />
+                  <div class="experience-identity"><h3>SEMS Welfare Foundation</h3><p>Management Intern</p></div>
+                  <span class="experience-duration">Remote · 2 months</span>
+                </div>
+                <p>Supported team coordination and developed hands-on experience with leadership, problem solving, and Excel.</p>
+                <div class="experience-tags"><span>Team coordination</span><span>Excel</span><span>Leadership</span></div>
+              </div>
+            </article>
+
+            <article class="timeline-row" id="highlights" data-step="highlights">
+              <div class="timeline-label"><span class="label-marker"></span>Highlights</div>
+              <div class="timeline-rail"><span class="rail-node"></span></div>
+              <div class="timeline-card highlights-card">
+                <p class="card-kicker">05 / MILESTONES &amp; LEARNING</p>
+                <div class="highlight-list">
+                  <div><span class="highlight-year">2026</span><p><strong>Web Development Fundamentals</strong><small>IBM SkillsBuild</small></p></div>
+                  <div><span class="highlight-year">2026</span><p><strong>Generative AI Mastermind</strong><small>Outskill</small></p></div>
+                  <div><span class="highlight-year">2025</span><p><strong>Smart India Hackathon</strong><small>University level · Certificate</small></p></div>
+                  <div><span class="highlight-year">2023</span><p><strong>Electric Mobility Hackathon</strong><small>First runner-up · BML Munjal University</small></p></div>
+                  <div><span class="highlight-year">2023</span><p><strong>Introduction to AI and Robotics</strong><small>Amrita Vishwa Vidyapeetham</small></p></div>
+                  <div><span class="highlight-year">2022</span><p><strong>NCC Cadet ‘A’ Certificate</strong><small>National Cadet Corps</small></p></div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="projects-section section-shell" id="projects">
+          <div class="section-heading-row">
+            <div><p class="eyebrow"><span class="eyebrow-dot"></span>Selected work</p><h2>Ideas into<br /><span>real things.</span></h2></div>
+            <p class="section-heading-note">Projects shaped by curiosity, collaboration, and the wish to make useful things.</p>
+          </div>
+          <div class="project-grid">
+            <article class="project-card project-weather scroll-blur">
+              <div class="project-visual weather-visual">
+                <img class="project-screenshot" src="assets/images/weathergpt-preview.png" alt="WeatherGpt loading screen for weather and agro-advisory data" />
+                <span class="visual-index" aria-hidden="true">01</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta"><span>AI · Climate information</span><span>Live project</span></div>
+                <h3>WeatherGpt</h3>
+                <p>A multilingual IVR platform for weather forecasts, agro-meteorological advisories, and emergency alerts, using data from official sources.</p>
+                <div class="project-bottom"><div class="project-tags"><span>Multilingual IVR</span><span>Climate data</span></div><a class="project-link" href="https://weathergpt.duckdns.org/" target="_blank" rel="noreferrer" aria-label="Visit WeatherGpt">↗</a></div>
+              </div>
+            </article>
+            <article class="project-card project-aayas scroll-blur">
+              <div class="project-visual aayas-visual">
+                <img class="project-screenshot" src="assets/images/aayas-smart-farm.png" alt="Rural farm landscape with trees, a windmill, and a tractor" />
+                <span class="visual-index" aria-hidden="true">02</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta"><span>Agriculture · Supply chain</span><span>Government of Odisha</span></div>
+                <h3>AAYAS</h3>
+                <p>A supply chain transparency concept for agricultural produce, focused on helping farmers and stakeholders follow produce from origin to market.</p>
+                <div class="project-bottom"><div class="project-tags"><span>Traceability</span><span>Agriculture</span></div><span class="project-link muted-link" aria-label="Project link coming soon">↗</span></div>
+              </div>
+            </article>
+          </div>
+          <p class="github-note"><span class="github-spark">✳</span> More of my work is coming to GitHub soon.</p>
+        </section>
+
+        <section class="contact-section section-shell" id="contact">
+          <div class="contact-main">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>Open to internships</p>
+            <h2>Have an opportunity?<br />Let’s <span>talk.</span></h2>
+            <p class="contact-note">I’m excited to learn, contribute, and build useful things with a team.</p>
+            <div class="contact-actions">
+              <a class="button button-dark" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=simran091206@gmail.com" target="_blank" rel="noreferrer"><img class="brand-icon small-brand-icon" src="assets/icons/gmail.png" alt="" />Email me <span aria-hidden="true">↗</span></a>
+              <a class="button button-outline" href="https://www.linkedin.com/in/simran-kochhar-858658277/" target="_blank" rel="noreferrer"><img class="brand-icon small-brand-icon" src="assets/icons/linkedin.png" alt="" />Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="contact-columns scroll-blur">
+            <div><p class="column-title">Explore</p><a href="#home">Home</a><a href="#about">About me</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#internship">Internship</a></div>
+            <div><p class="column-title">Contact</p><a class="email-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=simran091206@gmail.com" target="_blank" rel="noreferrer"><img class="brand-icon small-brand-icon" src="assets/icons/gmail.png" alt="" />simran091206@gmail.com</a><span>Karnal, Haryana, India</span></div>
+            <div><p class="column-title">Find me</p><a class="linkedin-link" href="https://www.linkedin.com/in/simran-kochhar-858658277/" target="_blank" rel="noreferrer"><img class="brand-icon small-brand-icon" src="assets/icons/linkedin.png" alt="" />LinkedIn ↗</a><span class="coming-soon">GitHub · coming soon</span></div>
+          </div>
+          <p class="footer-name scroll-blur" aria-label="Simran">Simran</p>
+          <div class="footer-bottom scroll-blur"><span>© <span id="year">2026</span> Simran</span><a href="#home">Back to top ↑</a><span>Made with curiosity <span class="heart">♥</span></span></div>
+        </section>
+      </main>
+    </div>
+    <div class="custom-cursor" aria-hidden="true"></div>
+  </body>
+</html>
